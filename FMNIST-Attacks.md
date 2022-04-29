@@ -8,6 +8,10 @@ All the models taken at 40th epoch
 
 ![nm_1](uploads/dee1c320749634696766e84a9b0f8c9b/nm_1.5_cn_0.1-1.0.png)
 
+# L2 PGD
+
+![nm_0](uploads/14dc1672a7cc9498b0f698be5293c6dd/nm_0.1_cn_0.1-1.0.png)![nm_0](uploads/9a58faab2d1212f5311750ad58534583/nm_0.2_cn_0.1-1.0.png)![nm_0](uploads/d2d4670ebca79bc8d8c45c1a452d1894/nm_0.5_cn_0.1-1.0.png)![nm_1](uploads/d66c976aaa3b82e1f4c915b146996fd9/nm_1.0_cn_0.1-1.0.png)![nm_1](uploads/58de9f814ffa4f4cafcb7765d678e03c/nm_1.5_cn_0.1-1.0.png)
+
 # Carlini Wagner Attack
 
 ![nm_0](uploads/445ce3e3edd6bd527f4b9b93634c5249/nm_0.1_cn_0.1-1.0.png)
