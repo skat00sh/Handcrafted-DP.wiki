@@ -1,4 +1,5 @@
-All the models taken at 40th epoch
+All the models taken at 40th epoch.
+For all the plots the X-Axis = Epsilon and Y-axis = Success Rate
 
 # LINF PGD SR100 attack
 
