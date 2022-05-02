@@ -4,6 +4,7 @@
 
 
 * Note: Training curves are quite smooth for this one.
+
 | **Sigma** | **Clip Norm** | **Plateau@** | **Accuracy Train** | **Accuracy: Val** | **Epsilon/Privacy budget** | **Comments** |
 |-----------|---------------|--------------|--------------------|-------------------|----------------------------|--------------|
 | 0.1 | 0.1 | no | 65.4 | 64.96 | 7.09E+04 |  |
