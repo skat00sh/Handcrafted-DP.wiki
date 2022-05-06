@@ -1,31 +1,42 @@
-* All the models taken at 40th epoch. For all the plots the X-Axis = Epsilon and Y-axis = Success Rate **EXCEPT** Carlini Wagner Attack where it's X-Axis= Step Size and Y-Axis=Success Rate
-* Link to all the plots on sharepoint -> [Sharepoint Link  ](https://fraunhofer.sharepoint.com/:f:/s/Handcrafted-DP/EkWFWoROs5NEqxwh3A9KwaUB47t21Ro5e_cLB36msVhfQw?e=P08eH8)
+* All the models taken at 40th epoch. 
+* For all the plots the X-Axis = Epsilon and Y-axis = Success Rate **EXCEPT** Carlini Wagner Attack where it's X-Axis= Step Size and Y-Axis=Success Rate
+* Link to all the plots on sharepoint -> [Sharepoint Link](https://fraunhofer.sharepoint.com/:f:/s/Handcrafted-DP/EkWFWoROs5NEqxwh3A9KwaUB47t21Ro5e_cLB36msVhfQw?e=P08eH8)
 * Click the title below to browse the corresponding plots on sharepoint
 
 # [LINF PGD SR100 attack](https://fraunhofer.sharepoint.com/:f:/s/Handcrafted-DP/EpBfAc09YxlLvdzNrswu3y8BXUP9PlxDFLdeq7pHkO7gIg?e=Lzgv3a)
 
-![nm_0](uploads/a5837c4ab7fab65b17f02bb6361c2f9d/nm_0.1_cn_0.1-1.0.png) ![nm_0](uploads/4881e08e133d4c069a0cfa1fe12c7be9/nm_0.2_cn_0.1-1.0.png)
+![nm_0](uploads/82b7d0b89ffd06851cf21c1d7aac64f1/nm_0.1_cn_0.1-1.0.png)
 
-![nm_0](uploads/37b99be144c805a186d774a544ec96fe/nm_0.5_cn_0.1-1.0.png)![nm_1](uploads/62c2d50afe2de057dd919ba44fc75c5f/nm_1.0_cn_0.1-1.0.png)
+![nm_0](uploads/448645557b84eca4c51e8da8c76a76ec/nm_0.2_cn_0.1-1.0.png)
 
-![nm_1](uploads/dee1c320749634696766e84a9b0f8c9b/nm_1.5_cn_0.1-1.0.png)
+![nm_0](uploads/32073460c4f8528147703f91e7cf4595/nm_0.5_cn_0.1-1.0.png)
+
+![nm_1](uploads/8887c8b0aea00bcf08ff94181820d7e4/nm_1.0_cn_0.1-1.0.png)
+
+![nm_1](uploads/2c93636a2f909f3a344877fd8e5a6a94/nm_1.5_cn_0.1-1.0.png)
 
 # [L2 PGD](https://fraunhofer.sharepoint.com/:f:/s/Handcrafted-DP/EpBfAc09YxlLvdzNrswu3y8BXUP9PlxDFLdeq7pHkO7gIg?e=qTE0QS)
 
-![nm_0](uploads/14dc1672a7cc9498b0f698be5293c6dd/nm_0.1_cn_0.1-1.0.png)![nm_0](uploads/9a58faab2d1212f5311750ad58534583/nm_0.2_cn_0.1-1.0.png)![nm_0](uploads/d2d4670ebca79bc8d8c45c1a452d1894/nm_0.5_cn_0.1-1.0.png)![nm_1](uploads/d66c976aaa3b82e1f4c915b146996fd9/nm_1.0_cn_0.1-1.0.png)![nm_1](uploads/58de9f814ffa4f4cafcb7765d678e03c/nm_1.5_cn_0.1-1.0.png)
+![nm_0](uploads/6b6d70ee8b22b958438e9a268770722e/nm_0.1_cn_0.1-1.0.png)
+
+![nm_0](uploads/3e086c107eca17e3814b7adcd01b9217/nm_0.2_cn_0.1-1.0.png)
+
+![nm_0](uploads/1c6b071a1a4d689cce68a2e20d099ac3/nm_0.5_cn_0.1-1.0.png)
+
+![nm_1](uploads/7965cda3680f0c2c876fc3fe52f7a465/nm_1.0_cn_0.1-1.0.png)
+
+![nm_1](uploads/b0ab368692eba910d955592609c98ce5/nm_1.5_cn_0.1-1.0.png)
 
 # [Carlini Wagner Attack](https://fraunhofer.sharepoint.com/:f:/s/Handcrafted-DP/EvH7_zTA8ddLqChu32BjvesBj6DitzK8qxFNITe3GpxXUQ?e=yH9a42)
 
 ## Steps vs Success Rate
 
-![nm_0](uploads/8a16ca5f46111d7eee0ccdb4c6d07279/nm_0.1_cn_0.1-1.0.png)
+![nm_0](uploads/94beca07006a38632f57cba653490f71/nm_0.1_cn_0.1-1.0.png)
 
-![nm_0](uploads/622525fd46b84a61f54a9206312cb65a/nm_0.5_cn_0.1-1.0.png)![nm_1](uploads/2376ac382e8863d391e31f32659c3365/nm_1.0_cn_0.1-1.0.png)![nm_1](uploads/c905e90decd6f04769366ee5e7b91ee2/nm_1.5_cn_0.1-1.0.png)
+![nm_0](uploads/02f06efea88df319f012848badb27638/nm_0.2_cn_0.1-1.0.png)
 
-## Incorrectly plotted against epsilon instead of steps
+![nm_0](uploads/a044f28df34452209869fecab14ca25c/nm_0.5_cn_0.1-1.0.png)
 
-![nm_0](uploads/445ce3e3edd6bd527f4b9b93634c5249/nm_0.1_cn_0.1-1.0.png)
+![nm_1](uploads/c29f60bc74bfd4ef585bdf7eb4f4614b/nm_1.0_cn_0.1-1.0.png)
 
-![nm_0](uploads/7c7440b4ba4d2a8eebed2f2100421842/nm_0.2_cn_0.1-1.0.png)
-
-![nm_0](uploads/5623336e8b17eb19870bb1ad0468db54/nm_0.5_cn_0.1-1.0.png)![nm_1](uploads/62628527f73d13894eb4322871a049b7/nm_1.0_cn_0.1-1.0.png)![nm_1](uploads/fd66f050e535625df435b28cf57be621/nm_1.5_cn_0.1-1.0.png)
+![nm_1](uploads/62c2b747e7976ca4e6905f2322e773ca/nm_1.5_cn_0.1-1.0.png)
