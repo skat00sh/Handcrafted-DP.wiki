@@ -1,6 +1,6 @@
 # MNIST Attacks
 
-* All the models taken at 40th epoch.  except for the ones mentioned in the table below
+* All the models taken at 40th epoch. except for the ones mentioned in the table below
   | NM | CN | Checkpoint @ |
   |----|----|--------------|
   | 0.5 | 1.0 | 30 |
