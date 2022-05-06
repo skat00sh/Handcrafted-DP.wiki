@@ -6,11 +6,25 @@
 
 ## [LINF PGD SR100](https://fraunhofer.sharepoint.com/:f:/s/Handcrafted-DP/Eor5A6vCD2NBsgL4zIuA-rEBD0Kmqx1WncF4RUo6SEVm-Q?e=uuHuxv)
 
-![nm_0](uploads/72cda02e3959028903fee069175eb21c/nm_0.1_cn_0.1-1.0.png)![nm_0](uploads/5f25c1818b53577d2307df8ad79334c5/nm_0.2_cn_0.1-1.0.png)![nm_0](uploads/688cfd4e2c96fed9979b73330f43f75c/nm_0.5_cn_0.1-0.5_missing_1.0.png)![nm_1](uploads/5c05c927116f0fd59465190455721f6e/nm_1.0_cn_0.1-0.2_missing_0.3_0.5_1.0.png)![nm_1](uploads/cfafd8be1b05ffe935c763624e2e4eca/nm_1.5_cn_0.1-0.2_missing_0.3_0.5_1.0.png)
+![nm_0](uploads/ae07a8cd25963f5213118c92eb75e811/nm_0.1_cn_0.1-1.0.png)
+
+![nm_0](uploads/a3052d9506092b5a0082299813320abe/nm_0.2_cn_0.1-1.0.png)
+
+![nm_0](uploads/a67f76c01e90503abc3c22626cd73901/nm_0.5_cn_0.1-1.0.png)
+
+![nm_1](uploads/743b73db75fac9a6b981872e38a49654/nm_1.5_cn_0.1-1.0.png)
 
 ## [L2PGD](https://fraunhofer.sharepoint.com/:f:/s/Handcrafted-DP/EjZRLeb9oXRFlr2h6PtHe4ABAogoEvvegcSDuzpZrF0QjQ?e=twUPGS)
 
-![nm_0](uploads/22c78ff5cc292bfc290fa4d799594cce/nm_0.1_cn_0.1-1.0.png)![nm_0](uploads/68a777644f71e14f12934241e5d876cd/nm_0.2_cn_0.1-1.0.png)![nm_0](uploads/680c36a5fdc6dabc39706aa9ac9cee21/nm_0.5_cn_0.1-0.5_missing_1.0.png)![nm_1](uploads/26325ec2dcfbfbed5831dd09be8645a5/nm_1.0_cn_0.1-0.2_missing_0.3_0.5_1.0.png)![nm_1](uploads/f7ccf8d8abdc986b75b8b3029bd17b1e/nm_1.5_cn_0.1-0.2_missing_0.3_0.5_1.0.png)
+![nm_0](uploads/2b3dd6c76ff48dbb47d9051887662ba5/nm_0.1_cn_0.1-1.0.png)
+
+![nm_0](uploads/247af0570f7caa89884310b55c6a1618/nm_0.2_cn_0.1-1.0.png)
+
+![nm_0](uploads/c78a584743edbb99459010e07d4228f2/nm_0.5_cn_0.1-1.0.png)
+
+![nm_1](uploads/7b5d59fe7be63f5f28b4588541520112/nm_1.0_cn_0.1-1.0.png)
+
+![nm_1](uploads/f3159cee9d067570b1240c809824be01/nm_1.5_cn_0.1-1.0.png)
 
 ## [Carlini Wagner](https://fraunhofer.sharepoint.com/:f:/s/Handcrafted-DP/ElwQuTx3UmpKu7jO8bdaUYsBgxTb6mQaP1t4cfZ-v9qE_w?e=YSuw7B)
 
