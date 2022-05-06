@@ -2,7 +2,7 @@
 | Dataset | linf | l2pgd | cw |
 |---------|------|-------|----|
 | FMNIST | Increasing epsilon changes the starting point of the success <br>rate but all end up saturating at 100% around the same epsilon. <br>Except when the<br>eps=1.5 and cn=1.0 | For very high eps and cn, the model never<br>reaches a 100% accuracy | For High eps and cn, we see <br>a model approaching a 100% success rate near 10000th <br>step but <br>doesn't actually reach there |
-| MNIST |  |  |  |
+| MNIST |  |  | More steep success rates as compared to FMNIST considering they are both using the same model architecture for training. It's only when eps=1.5 and cn=1.0 that it took the roughly 4k steps to reach 100% success rate but otherwise it always achieved that before 1000th step |
 
 # CIFAR10 with Adam
 
