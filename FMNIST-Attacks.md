@@ -1,4 +1,4 @@
-* All the models taken at 40th epoch. 
+* All the models taken at 40th epoch.
 * For all the plots the X-Axis = Epsilon and Y-axis = Success Rate **EXCEPT** Carlini Wagner Attack where it's X-Axis= Step Size and Y-Axis=Success Rate
 * Link to all the plots on sharepoint -> [Sharepoint Link](https://fraunhofer.sharepoint.com/:f:/s/Handcrafted-DP/EkWFWoROs5NEqxwh3A9KwaUB47t21Ro5e_cLB36msVhfQw?e=P08eH8)
 * Click the title below to browse the corresponding plots on sharepoint
@@ -40,3 +40,15 @@
 ![nm_1](uploads/c29f60bc74bfd4ef585bdf7eb4f4614b/nm_1.0_cn_0.1-1.0.png)
 
 ![nm_1](uploads/62c2b747e7976ca4e6905f2322e773ca/nm_1.5_cn_0.1-1.0.png)
+
+### Carlini Wagner | Steps vs Epochs
+
+![eps_0](uploads/cbb591f7b7ee1bbc75f860a913ab93d5/eps_0.1-1.5_cn_0.1.png)
+
+![eps_0](uploads/5341da04497b784e4964b6753dcff922/eps_0.1-1.5_cn_0.2.png)
+
+![eps_0](uploads/12bd194b5eddd7ba2e78d12b2bc936c5/eps_0.1-1.5_cn_0.3.png)
+
+![eps_0](uploads/e50f6fe55f9f6a26010519399a5c1087/eps_0.1-1.5_cn_0.5.png)
+
+![eps_0](uploads/39492e4206cc49f744c7d4d35206d5ef/eps_0.1-1.5_cn_1.0.png)
